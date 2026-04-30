@@ -8,4 +8,4 @@ export default defineConfig({
   provider = "mysql"
   url      = env("DATABASE_URL")
 }
-});
+});   
